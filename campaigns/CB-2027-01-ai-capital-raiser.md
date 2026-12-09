@@ -36,7 +36,7 @@ LinkedIn: 2 posts a week. Email: newsletter every other week. Mix follows your 3
 Each post: one real observation, the business consequence, a soft pointer to the Readiness Score. No engagement bait.
 
 ## Not Ready and no-show leads
-Handled personally, not by a mass sequence (your call, Dec 9). Jim and Thomas emailed. Odelia, Sylvia and Jake drafts are waiting.
+Handled personally, not by a mass sequence (your call, Dec 9). 2 sent Dec 9. 3 more drafts waiting (see project files, kept out of the repo).
 
 ## What I need from you to approve
 1. Yes/no on the message and the 4-week targets.
