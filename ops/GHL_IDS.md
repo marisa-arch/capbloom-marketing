@@ -11,3 +11,9 @@
   - Marketing Operations 6b19900b8d25fdbd428fdba0: Workflows & Automation 6b1990298d25fdbd428fddd5 · Tracking & Data 6b1990298bf06be1b5089062 · System Health & Exceptions 6b19902aa1de6dbd9c0d4bb0
 - Task custom field keys (customFields on tasks): ai_employee, campaign, content_pillar, marketing_channel, deliverable_url, approval_requirement, approval_reference, performance_review_date, success_metric, execution_id, task_type, retry_count
 - Initial backlog: 11 tasks created Dec 9 (execution ids cb-task-01 … cb-task-11)
+
+## Campaign CB-2027-01 drafts (created Dec 9, all DRAFT, nothing scheduled)
+- Social Planner LinkedIn (Marisa profile) post 1 "I found a lie...": 6b19a67ead9cd185a7611305
+- Social Planner LinkedIn post 2 "$200K / phone": 6b19a67e0fe53588d66f1a83 (toolkit link placeholder)
+- Email campaign draft "the $200K problem": 6b19a689f5e67ac0df513dc3 (no subject, no list, toolkit link placeholder)
+- LinkedIn profile account id: 641ad550074a2e216aa05f46_jpJmYlB45copmQY7QBK1_4maZaMLPnj_profile
