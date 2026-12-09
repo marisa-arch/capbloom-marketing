@@ -32,12 +32,12 @@ The short version of what we talked about: [[one-line recap Marisa fills in, or 
 If it would help, reply with the one thing that's slowing your follow-up down most right now. I'll tell you honestly whether we're the right fit for it.
 Marisa
 
-**Email 2 (day 3)**
-Subject: The investors already in your CRM
+**Email 2 (day 3)** (v2: no second demo ask)
+Subject: The question I kept thinking about
 Hi {{contact.first_name}},
-Most raisers we talk to don't need more leads first. They need to know who already in their database deserves a call this week.
-That's the question our systems are built around: who needs attention, what to say, and what should happen next, without it depending on someone's memory.
-Want me to show you what that looks like on a sample of your own list? Grab 20 minutes here: [[demo link]]
+After our call I kept thinking about [[the thing they said is slowing them down]].
+For most raisers it isn't a lead problem. It's that the people already in the CRM don't get the right follow-up at the right time.
+If you're weighing whether to move forward, what's the one question you'd need answered to decide? Just reply and I'll answer it straight.
 Marisa
 
 **Email 3 (day 7)**
@@ -47,11 +47,11 @@ A lot of people leave a demo thinking "good idea, wrong month." That's fair.
 If timing is the issue, reply "later" and tell me roughly when. I'll check back then and won't fill your inbox before that.
 Marisa
 
-**Email 4 (day 14)**
-Subject: Should I close your file?
+**Email 4 (day 14)** (v2: no "close your file")
+Subject: Here when you're ready
 Hi {{contact.first_name}},
-I haven't heard back, so I'll assume now isn't the time. No problem.
-If anything changes with your next raise, just reply to this email and it comes straight to me.
+Raises have their own timing, so I'll stop sending these for now.
+When your next one starts coming together, reply here and we'll pick up where we left off. It comes straight to me.
 Marisa
 
 ## Open questions for Marisa (flagged, not guessed)
