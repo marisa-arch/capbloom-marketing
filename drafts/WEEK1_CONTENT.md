@@ -1,4 +1,5 @@
 # Week 1 drafts: The AI-Powered Capital Raiser
+APPROVED by Marisa Dec 9 (incl. anonymized October story). Not scheduled or sent.
 Campaign CB-2027-01. DRAFTS ONLY. Nothing scheduled or sent. Voice: cb-voice (snarky gear). Checked against the Marketing Brain and REVIEW.md.
 
 Both stories below are true and come from Dec 9 work and an October demo call. The demo story is anonymized. **Marisa: confirm you're OK telling it publicly.**
