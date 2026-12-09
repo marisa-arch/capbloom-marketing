@@ -1,5 +1,5 @@
 # Campaign brief: The AI-Powered Capital Raiser
-Campaign ID: CB-2027-01-ai-capital-raiser | Status: **DRAFT for Marisa** | Written Dec 9, 2026
+Campaign ID: CB-2027-01-ai-capital-raiser | Status: **APPROVED for setup only (Marisa, Dec 9). Nothing sent or scheduled. Newsletter list: TBD by Marisa.** | Written Dec 9, 2026
 
 ## The point, in one line
 Get demos booked again (none since Nov 13) by showing capital raisers what AI should take off their plate, and sending them to one lead magnet.
