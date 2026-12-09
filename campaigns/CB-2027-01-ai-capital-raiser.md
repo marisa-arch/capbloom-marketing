@@ -15,25 +15,25 @@ Proof rule: we show what we built and how it works. We do **not** claim client r
 | Measure | Baseline (last 90 days) | 4-week target |
 |---|---|---|
 | Demos booked | 6 (about 2 a month) | 4 |
-| Lead magnet opt-ins | about 1 a month | 15 |
+| Toolkit opt-ins | 0 in last 30 days | 15 |
 | Newsletter sent | 0 in 13 months | 2 |
 | Showed rate tracked | not tracked | 100% of demos |
 
 ## The one lead magnet
-**Capital Raise Readiness Score** (already live in GHL). No new build. Every post and email points here. Its follow-up (A.01 Welcome) ends with a demo invite.
-Small fix: confirm the score's thank-you email has a clear "book a call" next step.
+**AI Prompt Toolkit v2** ("The investors who'll fund your next raise are already in your phone"). 13 prompts, prompt 01 free, rest gated by email. Sends leads to GHL workflow "Capital Raiser Toolkit" with a hot/warm/no flag. (Replaces the Readiness Score quiz, Marisa Dec 9.)
+Before launch: paste v2 into the GHL page, and add the email + hot-lead alert steps to the workflow (see project files lead-magnet/).
 
 ## 4-week schedule
 LinkedIn: 2 posts a week. Email: newsletter every other week. Mix follows your 30/25/20/15/10 rule.
 
 | Week | LinkedIn post 1 | LinkedIn post 2 | Email |
 |---|---|---|---|
-| 1 | AI: "What should AI take off a raiser's plate?" | Capital raising: why warm investors sit untouched | Newsletter restart: "Who's already in your CRM?" + Readiness Score |
+| 1 | AI: "What should AI take off a raiser's plate?" | Capital raising: why warm investors sit untouched | Newsletter restart: "Who's already in your CRM?" + toolkit |
 | 2 | Build-in-public: Investor Intelligence, what it notices and why | CRM: follow-up that doesn't depend on memory | none |
-| 3 | AI: data vs. intelligence (you have the data, nobody's listening) | Story: a demo where the real problem wasn't leads (no names, no results) | Newsletter: "Communication without movement is just activity" + Readiness Score |
+| 3 | AI: data vs. intelligence (you have the data, nobody's listening) | Story: a demo where the real problem wasn't leads (no names, no results) | Newsletter: "Communication without movement is just activity" + toolkit |
 | 4 | Founder: what I changed my mind about building AI systems | Capital raising: the post-demo gap (what happens after "not ready") | none |
 
-Each post: one real observation, the business consequence, a soft pointer to the Readiness Score. No engagement bait.
+Each post: one real observation, the business consequence, a soft pointer to the toolkit. No engagement bait.
 
 ## Not Ready and no-show leads
 Handled personally, not by a mass sequence (your call, Dec 9). 2 sent Dec 9. 3 more drafts waiting (see project files, kept out of the repo).
