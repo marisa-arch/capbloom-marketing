@@ -2,7 +2,7 @@
 APPROVED by Marisa Dec 9 (incl. anonymized October story). Not scheduled or sent.
 Campaign CB-2027-01. DRAFTS ONLY. Nothing scheduled or sent. Voice: cb-voice (snarky gear). Checked against the Marketing Brain and REVIEW.md.
 
-Both stories below are true and come from Dec 9 work and an October demo call. The demo story is anonymized. **Marisa: confirm you're OK telling it publicly.**
+Both stories below are true and come from Dec 9 work and an October demo call. The demo story uses no names and no identifying details (Marisa rule: never name anyone publicly).
 
 ---
 
@@ -34,9 +34,9 @@ A syndicator told me on a call in October that someone promised her a million do
 
 They delivered $200K.
 
-She's closing her third deal in 14 months. Smart, experienced, 18 years in private banking. And she was relying on other people to bring the money.
+She's experienced and good at this. And she was relying on other people to bring the money.
 
-Her own investors? In her phone. Tagged by hand in the name field. "Joe LP Dallas."
+Her own investors? In her phone. Tagged by hand, right in the name field.
 
 I'm not laughing at her. Half the raisers I talk to have a version of this. A CRM they pay for and don't open, and the warm list living in their phone and their inbox.
 
@@ -58,11 +58,11 @@ A syndicator I talked to in October had a deal where someone promised her $1M.
 
 She got $200K.
 
-She's good at this. Third deal in 14 months, nearly two decades in private banking before that. Her limiting factor wasn't the deals. It was that the money always came through somebody else.
+She's good at this. Her limiting factor wasn't the deals. It was that the money always came through somebody else.
 
 Then she showed me where her own investors lived.
 
-Her phone. Contacts tagged by hand in the name field. "Joe LP Dallas." She was paying for a CRM that did nothing because nobody had ever set it up to do anything.
+Her phone. Contacts tagged by hand, right in the name field. She was paying for a CRM that did nothing because nobody had ever set it up to do anything.
 
 Should she be building her own base? Absolutely. And the first move isn't more leads. It's figuring out who she already knows that deserves a call this week.
 
