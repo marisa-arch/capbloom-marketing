@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI marketing department process map</title>
-<meta name="claude:search" content="A one-page process map of an AI marketing department's weekly cycle. Shows each step as a loop diagram and a table: who does it, what happens, which task board status it uses, and where the owner's approval sits. Like a swimlane or workflow chart for a small marketing team.">
+<meta name="claude:search" content="A one-page process map of an AI marketing department's weekly cycle. Shows each step as a loop diagram and a table: who does it, what happens, which task board status it uses, where the owner's approval sits, and which skill runs each agent. Like a swimlane or workflow chart for a small marketing team.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -73,13 +73,34 @@ tr.you .who{background:var(--g);color:#111827}
 </section>
 
 <section class="band">
+  <h2>The agents (each one is one of your skills)</h2>
+  <table class="stack">
+    <thead><tr><th>Step</th><th>Agent</th><th>Skill</th><th>Day</th></tr></thead>
+    <tbody>
+      <tr><td>Ideas</td><td>Content Scout</td><td>cb-engine-content-scout</td><td>Mon</td></tr>
+      <tr><td>Ideas</td><td>AI Opportunity Scout</td><td>cb-engine-ai-opportunity-scout</td><td>Mon</td></tr>
+      <tr><td>Ideas</td><td>Founder Interview (with you)</td><td>cb-engine-weekly-content-session</td><td>Fri</td></tr>
+      <tr><td>Do the work</td><td>Atomizer</td><td>cb-engine-content-atomizer</td><td>Tue</td></tr>
+      <tr><td>Do the work</td><td>LinkedIn Writer</td><td>cb-brand-linkedin-post</td><td>Tue</td></tr>
+      <tr><td>Do the work</td><td>Facebook Writer</td><td>cb-engine-social-batch</td><td>Tue</td></tr>
+      <tr><td>Do the work</td><td>Instagram Writer</td><td>cb-engine-instagram-copy, cb-insta-batch</td><td>Tue</td></tr>
+      <tr><td>Do the work</td><td>Blog Writer</td><td>cb-brand-blog</td><td>Wed</td></tr>
+      <tr><td>Do the work</td><td>Newsletter Writer</td><td>cb-brand-newsletter</td><td>Wed, every other week</td></tr>
+      <tr><td>Quality check</td><td>Voice Check, then QC Gate</td><td>cb-brand-voice-capbloom, cb-qc-gate</td><td>After every draft</td></tr>
+      <tr><td>Your approval</td><td>You</td><td>Notion Approve board</td><td>Any day</td></tr>
+    </tbody>
+  </table>
+  <p class="foot" style="margin-top:14px">Mapped, not wired yet. Each agent gets one hand test, any send or publish step is locked to draft, then you approve the schedule.</p>
+</section>
+
+<section class="band">
   <h2>Where you come in</h2>
   <div class="cards">
     <div class="card"><h3>Approve or reject</h3><p>Anything public, any spend, any account change. Filter the GHL Space to "Awaiting Approval." Comment yes or no on the task.</p></div>
     <div class="card"><h3>Read the Friday report</h3><p>One page: results vs targets, what shipped, what is stuck, decisions needed.</p></div>
     <div class="card"><h3>Hit stop if needed</h3><p>Write "PAUSE" in the project, or add the tag marketing-paused in GHL. All AI actions stop.</p></div>
   </div>
-  <p class="foot" style="margin-top:20px">Built from AGENTS.md, agents/ROLES.md and ops/TASK_OPERATIONS.md (approved v2, Dec 9, 2026). No new design.</p>
+  <p class="foot" style="margin-top:20px">Built from AGENTS.md, agents/ROLES.md and ops/TASK_OPERATIONS.md. Agent roster updated Dec 10, 2026.</p>
 </section>
 
 <script>
