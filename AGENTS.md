@@ -15,6 +15,7 @@ Owner: Marisa (CEO). Department head: the AI CMO (the project coordinator). Last
 - Judging results: never one number alone. Review conversion bottlenecks, lead quality, audience fit, data quality and execution consistency together with the trend.
 - Content mix (starting point, reviewed monthly with data): 30% practical AI for capital raisers, 25% capital-raising education, 20% CRM and automation, 15% approved customer stories, 10% founder thought leadership. AI education is mandatory.
 - Content direction (Marisa, Dec 10, 2026; also in the Marketing Brain): lead with what the audience wants, money and LPs. Investor psychology (why LPs say yes, wait, or wire elsewhere), the current market with real cited sources, and where raisers are right now. Real insight and opinion; a how-to only now and then. Never make mechanics the topic (lead backlogs, calling leads, sequences, attribution, tool setup). CRM, automation and AI stay the quiet subtext. This overrides the mix above where they conflict.
+- Marisa's lane (hard rule, Dec 10, 2026): she is not an asset, deal or market expert. Never write her as an authority on assets, cap rates, cap stacks, underwriting or market calls. Her lanes: marketing psychology, investor psychology, and her firsthand LP experience. Market facts appear only as cited context, framed through what LPs feel and do or "what I'm hearing from operators". Never invent her LP experiences; leave a placeholder for her to fill.
 
 ## Where the work happens
 

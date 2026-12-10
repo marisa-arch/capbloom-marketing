@@ -19,6 +19,7 @@ Use for anything an audience will see. Score each 1 to 5, with one line of reaso
 7. Originality: real observation or build, not generic AI commentary.
 8. CTA fit: one CTA, matched to the channel and the reader's readiness.
 9. Money and LP value (added Dec 10, 2026): does it help a raiser get investors or capital, through investor psychology, the current market, or where raisers are now? A post whose main topic is mechanics (lead backlogs, calling leads, sequences, attribution, tool setup) scores 1.
+10. Marisa's lane (added Dec 10, 2026): she speaks on marketing psychology, investor psychology and her own LP experience only. Any line that has her giving expert analysis on assets, cap rates, cap stacks, underwriting or market calls is Important. Market facts must be cited context, framed through LP behavior or "what I'm hearing from operators".
 
 ## Internal deliverables
 
