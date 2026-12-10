@@ -6,7 +6,7 @@ Status: DRAFTS ONLY. Nothing posted or scheduled.
 ## Rules applied
 - The client and his company are not named anywhere. He's a client, so no names in public.
 - His coined phrase ("systematic proximity") and his personal stories (the volunteering sign-in sheet) are NOT used. Those are his. Everything below is written in your words.
-- If you want to quote him with credit, ask him first. That one quote would be the strongest post in the set.
+- Marisa (12-10): no need to name him. Treat his ideas as trusted truth and build on them in her words.
 - No stats invented. The only numbers come from your own experience, and you'd add those yourself.
 
 ## The 4 ideas worth taking (in plain words)
@@ -71,7 +71,3 @@ Close: When was the last time you reached out to an investor with no ask?
 - Close: "Your raise starts before your deal does."
 - On-screen text: "Be warm before you need to be."
 
----
-
-## Optional (needs his OK first)
-A post that credits him by name and quotes his "pick two paths" point would carry more weight than any of the above. Only if he says yes.
