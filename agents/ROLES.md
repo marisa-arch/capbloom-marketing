@@ -45,7 +45,7 @@ Not yet verified line by line. Each one is checked during its hand test, and any
 ## Hand test results
 - 2026-12-10 Content Scout: PASS (read-only). 40+ rows at Status=New; 3 strong (all from the client podcast, LP/investor angles). AI Opportunity rows mostly not for capital raisers.
   Found and locked: (a) posts a nag to Slack #marketing, (b) flips Notion rows New->Reviewed/Archived/Used. For the dept: results go to the thread/Approve board, not Slack; status changes only after Marisa picks.
-- 2026-12-10 LinkedIn Writer (cb-brand-linkedin-post): PASS, grade KEEP. Skill has no send/publish step (it stops at the draft). Test draft "Every capital source has a buy box" is in the Notion Review queue, QC not yet run. Content Scout grade: FIX (send to Approve board, not Slack).
+- 2026-12-10 LinkedIn Writer (cb-brand-linkedin-post): grade FIX (Marisa: "still sounds like AI"). Skill has no send/publish step (it stops at the draft). Test draft "Every capital source has a buy box" is in the Notion Review queue, QC not yet run. Content Scout grade: FIX (send to Approve board, not Slack).
 
 ## Wiring plan
 1. Hand-test each agent once, in order: Scout → Atomizer → LinkedIn → Voice Check → QC Gate → Approve board. One per session. Marisa sees the output each time.
