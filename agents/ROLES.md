@@ -1,24 +1,48 @@
-# AI employee roles (DRAFT v2)
+# The agents (one-page roster, Dec 10, 2026)
+Each agent = one of Marisa's existing Claude skills. Every agent reads the Notion Marketing Brain first (current rules incl. Dec 10: LP / investor psychology focus, Marisa is not positioned as a deal expert). Detailed v2 role specs: `ROLES_v2_detail.md`.
 
-Type: **CW** = Claude worker thread, **GA** = GHL native AI agent, **WF** = GHL deterministic workflow. Rule: use WF whenever fixed rules are enough. ✅ = active in first 30 days. ⏩ = activated when campaign testing needs it (8, 9, 14). All roles follow the AGENTS.md tiers; a role's tier column never grants more than that.
+Status: **mapped, not wired.** Nothing runs on a schedule. Each agent gets one hand test, then Marisa approves a weekly schedule.
 
-All roles share: knowledge = Notion Marketing Brain + relevant Drive files; approvals = AGENTS.md permission tiers; completion = hand-off with evidence, assumptions and decisions needed; backlog item closed in GHL Projects.
+## Idea agents (find what to talk about)
+| Agent | Skill(s) | When (proposed) | Output lands |
+|---|---|---|---|
+| Content Scout | cb-engine-content-scout | Mon | Idea list → GHL "Mktg Opportunities" + Notion |
+| AI Opportunity Scout | cb-engine-ai-opportunity-scout | Mon | AI education ideas → same |
+| Founder Interview | cb-engine-weekly-content-session | Fri (with Marisa, 30 min) | Raw stories and opinions → next week's content |
 
-| # | Role | Type | Mission | Triggers | Inputs → Outputs | Tools / tier | KPIs |
-|---|---|---|---|---|---|---|---|
-| 1 | AI CMO ✅ | CW (coordinator) | Owns department: priorities, backlog, delegation, reporting | Daily check, Monday planning, Friday report, exceptions | Baseline, results, Brain → plans, task assignments, exec report | All reads; GHL Projects writes at Tier B | Qualified leads, demos attended, backlog on time |
-| 2 | Analytics ✅ | CW | Baseline, metrics definitions, campaign measurement | Weekly, campaign end, CMO request | GHL reads → `metrics.md`, dashboards, bottleneck list | GHL read-only | Data gaps closed, report accuracy |
-| 3 | Content strategist + copywriter ✅ | CW | Turn strategy into posts, emails, lead magnets | Weekly batch, campaign brief | Brief, Brain, voice skills → drafts + QC result | Repo, Notion/Drive read; QC + voice skills | Scorecard avg, engagement → lead rate |
-| 4 | AI research + education ✅ | CW | Practical AI workflows for capital raisers (mandatory pillar) | Weekly, news trigger from daily check | Web, builds → education briefs, evidence records | Web, repo | Lead magnet opt-ins, demand signals for AI offers |
-| 5 | Brand + QA reviewer ✅ | CW (subagent, Sonnet) | Review vs REVIEW.md | Every finished piece | Draft → verdict + scorecard | Read-only; cannot edit guardrails | First-pass approval rate |
-| 6 | Market + competitor research | CW | What competitors and the market are saying | Monthly, campaign planning | Web → brief with sources | Web | Ideas used in campaigns |
-| 7 | Repurposing | CW | One asset → many formats | After an approved long piece | Approved piece → channel variants | Repo, skills | Output per approved asset |
-| 8 | Social planner ⏩ | CW → WF | Calendar; schedule approved posts in Social Planner | Weekly; Tier C inside a campaign | Approved posts → scheduled posts | Social Planner (Tier C) | Posting consistency |
-| 9 | Email marketer ⏩ | CW + WF | Nurture sequences and broadcasts | Campaign brief | Approved copy → GHL templates/workflows (draft) | Email templates, workflows (Tier B/C) | Reply, click, demo rate |
-| 10 | Qualified lead research | CW | "Who is already in here you should talk to" | Weekly | CRM reads (CapBloom location) → prioritized list in GHL (counts in repo) | GHL read (Tier A); tags only at Tier B | Qualified leads surfaced → demos |
-| 11 | Lead intake + routing | WF | Tag, score, assign new leads | Form/opt-in submitted | Contact → tags, pipeline stage, task | Native | Speed to first touch |
-| 12 | Demo booking + reminders | WF | Book and confirm demos, cut no-shows | Booking link, appointment events | Appointment → reminders, no-show task | Native | Demo attendance |
-| 13 | Inbound conversation agent | GA | Answer inbound questions, offer demo | Inbound message | Message → reply/booking | Native; Tier D until tested | Booked demos, escalations handled |
-| 14 | CMO handoff runner ⏩ | WF | Execute Claude assignments in GHL | Tag added or test contact enrolled by Claude | Trigger → actions, log note, task update | Native | Success rate, zero duplicates |
+## Writing agents (turn ideas into drafts)
+| Agent | Skill(s) | When (proposed) | Output lands |
+|---|---|---|---|
+| Atomizer | cb-engine-content-atomizer | Tue | 1 idea → channel pieces |
+| LinkedIn Writer | cb-brand-linkedin-post | Tue | 2 posts/week → Notion Approve board |
+| Facebook Writer | cb-engine-social-batch | Tue | FB batch → Notion Approve board |
+| Instagram Writer | cb-engine-instagram-copy + cb-insta-batch | Tue | IG captions → Notion Approve board |
+| Blog Writer | cb-brand-blog (+ cb-engine-blog-scheduler) | Wed | Blog draft → Notion Approve board |
+| Newsletter Writer | cb-brand-newsletter (+ cb-voice for Marisa emails) | Wed, every other week | GHL email campaign **draft** |
 
-Handoffs: CMO → worker (GHL Projects task + thread); worker → reviewer → CMO; CMO → WF via tag/enrollment (role 14); WF → result logged on task/contact note → Analytics → CMO.
+## Check agents (nothing reaches Marisa unchecked)
+| Agent | Skill(s) | When | Output |
+|---|---|---|---|
+| Voice Check | cb-brand-voice-capbloom | after every draft | Fixes to voice |
+| QC Gate | cb-qc-gate (+ REVIEW.md) | after Voice Check | Pass / fix list. Pass → "Awaiting Approval" |
+
+## Running the department
+| Agent | Does | When |
+|---|---|---|
+| AI CMO | Plans the week, assigns, updates GHL board, Friday report | Mon + Fri |
+| Analytics | Results vs targets (demos, opt-ins) | Fri |
+| Lead Research | "Who's already in your CRM you should talk to" | Weekly, read-only |
+
+Approval board: Notion Approve view https://www.notion.so/257e6bd9210d4bf0802f3da07282c43a?v=432f3f5fb62c81f89a2b000cb5971353 (content) and GHL Space "Awaiting Approval" (campaign/ops tasks).
+
+## Must lock before wiring (can send or publish on their own)
+Not yet verified line by line. Each one is checked during its hand test, and any send/publish step is switched to draft-only first.
+- cb-engine-blog-scheduler (schedules blog posts)
+- cb-engine-ghl-publisher (publishes into GHL)
+- Old Notion Marketing Command Center routine (Slack #marketing, auto-publish) — check if still active
+- Any skill that posts to Slack #marketing
+
+## Wiring plan
+1. Hand-test each agent once, in order: Scout → Atomizer → LinkedIn → Voice Check → QC Gate → Approve board. One per session. Marisa sees the output each time.
+2. Lock any send/publish step found.
+3. Propose the weekly schedule (above) for Marisa's approval. Only then create scheduled runs.
