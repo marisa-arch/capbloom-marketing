@@ -42,6 +42,10 @@ Not yet verified line by line. Each one is checked during its hand test, and any
 - Old Notion Marketing Command Center routine (Slack #marketing, auto-publish) — check if still active
 - Any skill that posts to Slack #marketing
 
+## Hand test results
+- 2026-12-10 Content Scout: PASS (read-only). 40+ rows at Status=New; 3 strong (all from the client podcast, LP/investor angles). AI Opportunity rows mostly not for capital raisers.
+  Found and locked: (a) posts a nag to Slack #marketing, (b) flips Notion rows New->Reviewed/Archived/Used. For the dept: results go to the thread/Approve board, not Slack; status changes only after Marisa picks.
+
 ## Wiring plan
 1. Hand-test each agent once, in order: Scout → Atomizer → LinkedIn → Voice Check → QC Gate → Approve board. One per session. Marisa sees the output each time.
 2. Lock any send/publish step found.
