@@ -16,7 +16,7 @@ Public rule: no client or prospect names in any post. Names below are for intern
 
 1. **No new capital-raiser sales calls since mid-October.** The freshest prospect voice is 8+ weeks old. Content will go stale unless new calls or check-ins feed it.
 2. **734 nuggets mined, 0 marked "Used."** The mining works. The loop back to content does not. About half (350) are AI news items, not things real people said.
-3. **LinkedIn has no real numbers on file.** 316 of 336 posts are tagged "Low", about 10 unique posts "Medium/High", and no impressions or notes. The "Low" tag looks like a bulk default, not a measurement. Treat it as a weak signal.
+3. **LinkedIn reach dropped about 90% after March** because posting slowed (real export numbers below). The old Notion performance tags were wrong.
 
 ## Top 5 content themes (with evidence)
 
@@ -63,25 +63,52 @@ Questions prospects actually asked on demos:
 - Can I move my existing GHL account over without losing data?
 - How is AI used, and who approves what it writes?
 
-## LinkedIn: what worked and what didn't
+## LinkedIn: what worked and what didn't (REAL numbers)
 
-Caveat: based on the tier tags only, no raw numbers.
+Source: Marisa's LinkedIn analytics export, Dec 11 2025 to Dec 10 2026 (top 50 posts + daily totals). Replaces the earlier guess from Notion tags, which were wrong (several "Low" posts were actually top performers).
 
-What did better (Medium/High): personal stories tied to a business point.
-- "We dated for 6 years before we got married." (only High)
-- "I am a failed real estate investor."
-- "People thought Ozzy Osbourne ate a bat..."
-- "I skied with my kids yesterday..." / "I spent the weekend in NYC with my daughter."
-- "There are 2 types of investors:"
+**The year:** 48,436 impressions, 12,742 people reached, 2,958 followers. Audience is on target: 28% real estate, 8% financial services, mostly founders/owners at small firms.
 
-What did worse (Low): lecture-style capital-raising tips and generic hooks.
-- "Raising capital isn't complicated." / "There's no easy button in capital raising." / "Speed to lead is a marketing phrase." / "Your deal isn't my priority."
+**Biggest finding: reach fell off a cliff when posting slowed.**
+| Months | Impressions per month |
+|---|---|
+| Jan to Mar 2026 | 8,700 to 11,200 |
+| Apr 2026 | 4,600 |
+| May to Sept 2026 | 900 to 2,700 |
+| Oct 2026 | 144 |
+| Nov 2026 | 1,209 (one post, Nov 3) |
+Consistency matters more than any single post idea right now.
 
-Gap: the archive is mostly Founder Truth (131) and Relationships (67). Only 16 Systems posts. The Brain's current territories (AI That Notices, Boring Backend, Investor Intelligence) are almost untested on LinkedIn.
+**Most reach (personal moment, then a business point):**
+- I skied with my kids yesterday (Jan 26): 1,919 impressions
+- The tenor is cautious optimism, conference day 2 (Feb 19): 1,876 impressions, 144 engagements (best overall)
+- I didn't think my choices back then would... (Jan 22): 1,503
+- The most powerful thing on TV yesterday (Feb 9): 1,361
+- Yep, my traffic dipped, I was on vacation (Jan 5): 1,206
 
-Working takeaway: lead with a real moment (her life or a real call), then the business point. Fits the Brain's rule: the story is the entry point, the idea is why the post exists.
+**Best business posts (by engagement):**
+- I am a failed real estate investor (Mar 16): 112
+- You can't speak to high-net-worth investors like... (Mar 18): 103
+- I spent over an hour on a support Zoom yesterday (Feb 26): 102
+- You are not trying to convince your investors (Apr 8): 98
+- Most operators would've sent a generic pitch (Apr 23): 86
+- Your CRM shouldn't just store investors (Mar 19): 75
+- Stop looking for new investors, you have... (Mar 24): 72 (this is the Investor Intelligence message, and it worked)
+- Your list isn't cold because the market is (Mar 17): 70
 
-**One thing needed from Marisa:** the LinkedIn analytics export. On LinkedIn (desktop), open your profile, click Analytics (post impressions), click Export, pick "Past 365 days." Drop the Excel file in this project. That gives real impressions and engagement per post.
+**Weakest in the top 50 (still made the list, but low):**
+- A list full of 28-year-olds (Aug 7): 25 engagements
+- Jerry Seinfeld bit about car rentals (May 18): 28
+- I believe two things... (Nov 3): 1,043 impressions but only 35 engagements
+- I wrote your investor update for you (Aug 25): 37
+- Before venture capital, before syndications (Mar 11): 37
+- Everyone selling AI employees promises you (Jul 13): 49
+
+**What this means:**
+1. Post steadily again. The Jan to Mar rhythm is the one proven thing.
+2. Lead with a real moment from your week, then the point. That's your reach engine.
+3. For capital-raising posts, strong opinions about how raisers treat investors win ("can't speak to HNW like...", "stop looking for new investors"). Generic tips and AI-trend posts trail.
+4. Old Notion "Performance Tier" tags are unreliable. Don't use them.
 
 ## Proposed weekly check-in: "Real Stuff" (15 min)
 
