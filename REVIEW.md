@@ -18,6 +18,7 @@ Use for anything an audience will see. Score each 1 to 5, with one line of reaso
 6. Conversion intent: clear path toward a qualified lead or demo, fitting the piece's stage.
 7. Originality: real observation or build, not generic AI commentary.
 8. CTA fit: one CTA, matched to the channel and the reader's readiness.
+9. Email 70/30 (emails and sequences only): label each email educational or promotional (definitions in AGENTS.md). Under 70% educational for the sequence, or for the month's sends, is Important. Report the count, e.g. "3 of 4 educational (75%)".
 
 ## Internal deliverables
 

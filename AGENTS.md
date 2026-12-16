@@ -14,6 +14,7 @@ Owner: Marisa (CEO). Department head: the AI CMO (the project coordinator). Last
 - Targets: quarterly targets come from the 90-day baseline. Until then write "target pending baseline".
 - Judging results: never one number alone. Review conversion bottlenecks, lead quality, audience fit, data quality and execution consistency together with the trend.
 - Content mix (starting point, reviewed monthly with data): 30% practical AI for capital raisers, 25% capital-raising education, 20% CRM and automation, 15% approved customer stories, 10% founder thought leadership. AI education is mandatory.
+- **Email rule (Marisa, Dec 16): at least 70% of all CapBloom emails are educational.** Applies to every newsletter, nurture sequence, post-demo sequence and campaign plan. Educational = the reader can use it this week without buying anything (investor psychology, LP behavior, market context through the LP lens, practical AI). Promotional = demo asks, offers, pricing, product news, "just checking in". A soft P.S. or link doesn't make an educational email promotional. Count it per sequence and per month: if a plan is under 70%, add educational emails before anything else.
 
 ## Where the work happens
 

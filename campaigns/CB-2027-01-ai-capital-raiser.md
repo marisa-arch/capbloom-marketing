@@ -35,6 +35,8 @@ LinkedIn: 2 posts a week. Email: newsletter every other week. Mix follows your 3
 
 Each post: one real observation, the business consequence, a soft pointer to the toolkit. No engagement bait.
 
+Email 70/30 rule (Marisa, Dec 16): every newsletter in this campaign is educational first. The toolkit is a soft P.S., never the topic. Campaign emails so far: 2 of 2 educational (100%).
+
 ## Not Ready and no-show leads
 Handled personally, not by a mass sequence (your call, Dec 9). 2 sent Dec 9. 3 more drafts waiting (see project files, kept out of the repo).
 

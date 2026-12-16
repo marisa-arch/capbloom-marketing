@@ -54,6 +54,39 @@ Raises have their own timing, so I'll stop sending these for now.
 When your next one starts coming together, reply here and we'll pick up where we left off. It comes straight to me.
 Marisa
 
+## v3 (Dec 16): 70% educational rule
+v2 above was 0 of 4 educational (every email was an ask). v3 keeps Email 1 as the personal recap and turns Emails 2 to 4 into teaching emails with one soft line at the end. **Score: 3 of 4 educational (75%).** Drafts only, nothing in GHL. The opinions in Emails 2 and 3 need Marisa's OK that they're hers.
+
+**Email 1 (day 0): unchanged from v2.** Promotional/relationship.
+
+**Email 2 (day 3), educational**
+Subject: what your investors ask before the deal
+Hi {{contact.first_name}},
+Something from our call stuck with me, so here's one thing you can use this week whether we work together or not.
+Every investor on your list has a buy box. A family office and a first-time LP are not shopping for the same thing. One asks about taxes first. The other asks how fast they get paid.
+Then they all get the same deal email.
+Before your next deal goes out, open your notes from the last call with each investor. What did they actually ask about? Lead with that.
+If you want, reply with the question your investors ask most and I'll tell you how I'd sort them.
+Marisa
+
+**Email 3 (day 7), educational**
+Subject: what investors decide between raises
+Hi {{contact.first_name}},
+The months between raises feel quiet. Your investors are still deciding about you.
+They're deciding whether you're the person who only calls when you need money.
+One note a month that isn't a pitch fixes most of that. What you're seeing. A deal you passed on and why. Something an investor asked you that made you think.
+Not ready yet is fine, by the way. If timing is the issue, reply "later" with a rough month and I'll check back then.
+Marisa
+
+**Email 4 (day 14), educational**
+Subject: the prompt that finds investors in your phone
+Hi {{contact.first_name}},
+Last one from me for now, and it's a useful one.
+The people most likely to fund your next raise are usually already in your contacts. They just aren't in your CRM, or they're in there with no notes.
+We built a free AI prompt that audits your contacts and tells you who to call first. It's prompt 01 in our toolkit: [[TOOLKIT LINK]]
+Raises have their own timing. When your next one starts coming together, reply here and we'll pick up where we left off.
+Marisa
+
 ## Open questions for Marisa (flagged, not guessed)
 1. Which trigger: "showed" on the demo calendar, or moved to "07.Not Ready"? (Recommend: Not Ready, since that's where 4 of 6 demos stall.)
 2. Do we have a real, approved client result to use? If not, emails stay proof-free.
