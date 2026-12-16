@@ -17,3 +17,14 @@
 - Social Planner LinkedIn post 2 "$200K / phone": 6b19a67e0fe53588d66f1a83 (toolkit link placeholder)
 - Email campaign draft "the $200K problem": 6b19a689f5e67ac0df513dc3 (no subject, no list, toolkit link placeholder)
 - LinkedIn profile account id: 641ad550074a2e216aa05f46_jpJmYlB45copmQY7QBK1_4maZaMLPnj_profile
+
+## Email templates: Toolkit teaching series (created 2026-12-16, CapBloom location only, no sends, no workflows)
+- Toolkit Teach 1 - raise before you need the money: 6b22bbbc808c10e3da01bb47
+- Toolkit Teach 2 - your deck is paperwork: 6b22bc0405bcda258f18b4a8
+- Toolkit Teach 3 - talk less on the first call: 6b22bc05e049df1d37d4987b
+- Toolkit Teach 4 - what "let me think about it" means: 6b22bc07d8730a76b13d0200
+- Toolkit Teach 5 - teach more than you pitch: 6b22bc08d1b6d763956cbf04
+- Toolkit Teach 6 - your next check is already on your list: 6b22bc092708aa011698f7d4
+- Toolkit Teach 7 - the build trap: 6b22bc0a45ebd0d68d28118f
+- Toolkit Teach 8 - give it away: 6b22bc0b45ebd0d68d2811cc
+Note: preview text and from name left blank. Old PIT in cb-ops-ghl-push returns 401; created via lc-mcp create-email-template.
