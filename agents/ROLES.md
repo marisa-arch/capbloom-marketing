@@ -47,6 +47,8 @@ Not yet verified line by line. Each one is checked during its hand test, and any
   Found and locked: (a) posts a nag to Slack #marketing, (b) flips Notion rows New->Reviewed/Archived/Used. For the dept: results go to the thread/Approve board, not Slack; status changes only after Marisa picks.
 - 2026-12-10 LinkedIn Writer (cb-brand-linkedin-post): grade FIX (Marisa: "still sounds like AI"). Skill has no send/publish step (it stops at the draft). Test draft "Every capital source has a buy box" rewritten by Marisa, in Review queue. Her edits saved as new rules in the skill ("Learned from Marisa's edits", Dec 10). Content Scout grade: FIX (send to Approve board, not Slack).
 
+- 2026-12-16 QC Gate (cb-qc-gate): grade KEEP. Caught a made-up timeframe, 2 fragments, filler words. Its Slack summary step is locked (results go in the Notion row instead).
+
 ## Wiring plan
 1. Hand-test each agent once, in order: Scout → Atomizer → LinkedIn → Voice Check → QC Gate → Approve board. One per session. Marisa sees the output each time.
 2. Lock any send/publish step found.
