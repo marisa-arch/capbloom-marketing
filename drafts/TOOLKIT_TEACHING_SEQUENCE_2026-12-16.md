@@ -175,7 +175,7 @@ When you strip it down, raising capital is three things. You create content, you
 
 The CRM keeps you consistent, so nobody falls through the cracks and nobody feels like a number. That's its whole job.
 
-You probably don't need more leads, either. You need to talk to the ones you have.
+Talk to the leads you already have before you go looking for more.
 
 So here's your assignment, and it's the whole assignment. Close this email. Call one investor.
 
