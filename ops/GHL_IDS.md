@@ -27,4 +27,5 @@
 - Toolkit Teach 6 - your next check is already on your list: 6b22bc092708aa011698f7d4
 - Toolkit Teach 7 - the build trap: 6b22bc0a45ebd0d68d28118f
 - Toolkit Teach 8 - give it away: 6b22bc0b45ebd0d68d2811cc
+- Toolkit Teach 9 - the boring routine that raises money: 6b22e0b78cf2ea139c536009
 Note: preview text and from name left blank. Old PIT in cb-ops-ghl-push returns 401; created via lc-mcp create-email-template.
